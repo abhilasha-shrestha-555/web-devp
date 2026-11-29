@@ -1,10 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <style> h2,h3,h4,h5,h6 {color: blueviolet; font-family: cursive}; </style>
+    <style> 
+
+    :root {
+        --color-pink: #F13E93;
+        --color-pinku: #F891BB;
+        --color-skin: #F9D0CD;
+        --color-yellow: #FAFFCB;
+    }
+
+    body{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color: var(--color-yellow);
+    }
+
+    h2,h3,h4,h5,h6 {color: blueviolet; font-family: cursive;}
+
+    #para1, #para2, #para4 {
+        color: rgb(222, 23, 56);
+    }
+
+    #para3 {
+        color: rgb(18, 102, 74);
+    }
+
+    .text-bold{
+        font-weight: bold;
+    }
+
+    .italic {
+        font-style: italic;
+    }
+
+    .card {
+        border: 1px solid red;
+        border-radius: 4px;
+        width: 200px;
+        text-align: center;
+    }
+
+    .card-yum .card-name, .card-toy .card-game{
+        color: rgb(74, 221, 126);
+        font-weight: bold;
+    }
+    .card-yum .card-game, .card-toy .card-name{
+        color: rgba(202, 101, 202, 0.749);
+        font-weight: bold;
+    }
+
+    </style>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hello kityy</title>
+    <title> hello kityy </title>
+
 </head>
 <body>
 
@@ -26,6 +76,24 @@
     <img src="./image/hello.jpg" alt="" height="400" width="400">
     <img src="./image/cake.jpeg" alt="" height="400" width="400">
 
+    <p id="para1" class= "text-bold italic"> it's beginning to look alot like christmas </p>
+    <p id="para2"> santa claus woo </p>
+    <p id="para3" class="text-bold italic"> dashing through the snow </p>
+    <p id="para4"> jingle bell </p>
+
+    <div class="card card-yum">
+        <div class="content">
+            <p class="card-name"> cotton candy </p>
+            <p class="card-game"> hot chocolate </p>
+        </div>
+    </div>
+
+    <div class="card card-toy">
+        <div class="content">
+            <p class="card-name"> teddy bear </p>
+            <p class="card-game"> cold chocolate </p>
+        </div>
+    </div>
 
 </body>
 </html>
