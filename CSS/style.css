@@ -1,0 +1,32 @@
+
+     :root {
+        --color-pink: #F13E93;
+        --color-pinku: #F891BB;
+        --color-skin: #F9D0CD;
+        --color-yellow: #FAFFCB;
+     }
+     
+     *{
+        margin: 0 ;
+        padding: 0;
+        box-sizing: border-box;
+     }
+
+     body{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color: var(--color-yellow);
+    }
+
+    h2,h3,h4,h5,h6 {color: rgb(212, 47, 146); font-family: cursive;}
+    h1 {color: rgb(46, 100, 201);}
+
+    li{
+        list-style-type: lower-roman;
+    }
+
+    ol li::first-letter {
+text-transform: lowercase;
+font-size: 1.5em;
+font-weight: bold;
+color: var(--color-pink);
+    }
