@@ -76,5 +76,5 @@ ul li::first-letter {
     text-transform: uppercase;
     font-size: x-large;
     font-weight: 300;
-    color: aquamarine;
+    color: rgb(255, 127, 155);
 }
